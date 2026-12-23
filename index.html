@@ -117,8 +117,8 @@
   <main class="stage">
     <div class="track" id="track" tabindex="0" aria-label="페이지 뷰어">
       <section class="slide" aria-label="1 / 6 페이지, 표지"><img src="page-1.jpg" alt="1페이지 표지: 연성대학교 게임콘텐츠과" draggable="false"></section>
-      <section class="slide" aria-label="2 / 6 페이지, 교육과정"><img src="page-2.jpg" alt="2페이지 게임콘텐츠과 교육과정: 내 진로에 맞춘 AI 직무 트랙제" loading="lazy" draggable="false"></section>
-      <section class="slide" aria-label="3 / 6 페이지, 진로와 자격증"><img src="page-3.jpg" alt="3페이지 진로와 자격증: Lv.1 게이머에서, 게임 개발자로 전직!" loading="lazy" draggable="false"></section>
+      <section class="slide" aria-label="2 / 6 페이지, 진로와 자격증"><img src="page-3.jpg" alt="2페이지 진로와 자격증: Lv.1 게이머에서, 게임 개발자로 전직!" loading="lazy" draggable="false"></section>
+      <section class="slide" aria-label="3 / 6 페이지, 교육과정"><img src="page-2.jpg" alt="3페이지 게임콘텐츠과 교육과정: 내 진로에 맞춘 AI 직무 트랙제" loading="lazy" draggable="false"></section>
       <section class="slide" aria-label="4 / 6 페이지, 학기별 프로젝트"><img src="page-4.jpg" alt="4페이지 학기별 프로젝트와 학습 예시: 3년간 6번의 게임 제작 프로젝트" loading="lazy" draggable="false"></section>
       <section class="slide" aria-label="5 / 6 페이지, 비교과 프로그램과 현장 경험"><img src="page-5.jpg" alt="5페이지 비교과 프로그램과 현장 경험: 게임 제작부터 전시와 산학협력까지" loading="lazy" draggable="false"></section>
       <section class="slide" aria-label="6 / 6 페이지, 뒷표지"><img src="page-6.jpg" alt="6페이지 뒷표지: 연성대학교 로고와 QR코드" loading="lazy" draggable="false"></section>
@@ -140,7 +140,7 @@
   var track = document.getElementById('track');
   var slides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
   var N = slides.length, cur = 0;
-  var labels = ['표지','교육과정','진로와 자격증','학기별 프로젝트','비교과·현장 경험','뒷표지'];
+  var labels = ['표지','진로와 자격증','교육과정','학기별 프로젝트','비교과·현장 경험','뒷표지'];
   var counter = document.getElementById('counter'), labelEl = document.getElementById('label');
   var prev = document.getElementById('prev'), next = document.getElementById('next');
   var dotsWrap = document.getElementById('dots'), zoomBtn = document.getElementById('zoomBtn'), fsBtn = document.getElementById('fsBtn');
